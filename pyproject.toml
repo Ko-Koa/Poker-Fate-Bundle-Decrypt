@@ -1,0 +1,6 @@
+[project]
+name = "Poker-Fate-Tools"
+version = "1.0.0"
+description = "Poker Fate资源解密工具"
+requires-python = ">=3.11"
+authors = [{ name = "KOKOA" }]
